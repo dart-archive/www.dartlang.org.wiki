@@ -168,9 +168,8 @@ You can use different bold text (or none at all) if needed.
 
 ### Code (prettify)
 
-    {% prettify dart %}// First line of code...
-    // ...
-    // Last line of code.
+    {% prettify dart %}
+    // Code goes here...
     {% endprettify %}
 
 Instead of dart, you can use sh, html, js, yaml,
