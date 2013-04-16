@@ -141,12 +141,32 @@ Choose one of these:
 * libraries-and-apis 
 * design-decisions
 
-#### Title, author, date
+#### Boilerplate for the top of the file
+
+    ---
+    layout: default
+    title: "Creating Streams in Dart"
+    rel:
+      author: lasse-nielsen
+    description: "A Stream is a sequence of results; learn how to create your own."
+    has-permalinks: true
+    article:
+      written_on: 2013-03-12
+      collection: libraries-and-apis
+    ---
 
     # {{ page.title }}
-    <em>Written by Kathy Walrath<br />
+    {: .no_toc}
+
+    <em>Written by Bob Smith<br />
     <time pubdate date="2012-11-21">November 2012</time>
     </em>
+
+    A summary, no more than two paragraphs.
+
+    {% include toc.html %}
+
+    ## Your first header
 
 ### Notes and warnings
 
