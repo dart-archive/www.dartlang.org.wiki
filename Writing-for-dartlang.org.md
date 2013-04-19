@@ -18,6 +18,7 @@ and, if you’re contributing to DOM-related docs such as dart:html,
 
 #### Contents
 * Before you write
+   * Sign our CLA
    * Decide what you’d like/need to write about
    * Get into the spreadsheet
 * Write the article
@@ -48,11 +49,19 @@ and getting the article published and advertised.
 
 ## Before you write
 
+### Sign our CLA
+
+Sign Google's
+[contributor license agreement](https://developers.google.com/open-source/cla/individual)
+before you send us any contributions.
+(If you're a Google employee, you can skip this step.)
+
 ### Decide what you’d like/need to write about
 
 ### Get into the spreadsheet
 
-Talk to Kathy or to someone else in DevRel (Seth, Shailen, JJ, John)
+Talk to Kathy Walrath or to someone else in DevRel
+(Seth Ladd, Shailen Tuli, John McCutchan)
 so that you get into the Dart doc tasks spreadsheet.
 
 ## Write the article
