@@ -149,6 +149,7 @@ Choose one of these:
 * language-details 
 * libraries-and-apis 
 * design-decisions
+* performance
 
 #### Boilerplate for the top of the file
 
