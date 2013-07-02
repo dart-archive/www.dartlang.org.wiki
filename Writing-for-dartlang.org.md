@@ -1,5 +1,3 @@
-# Writing for dartlang.org
-
 (This page isn't done yet, but it's probably more useful than having nothing at all.)
 
 The Dart site at www.dartlang.org (and in particular, www.dartlang.org/articles/)
