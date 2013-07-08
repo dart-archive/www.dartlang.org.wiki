@@ -58,8 +58,9 @@ before you send us any contributions.
 
 ### Get into the spreadsheet
 
-Talk to Kathy Walrath or to someone else in DevRel
-(Seth Ladd, Shailen Tuli, John McCutchan)
+File a bug
+(and/or talk to Kathy Walrath or to someone else in DevRel—Seth Ladd,
+Shailen Tuli, Mary Campione)
 so that you get into the Dart doc tasks spreadsheet.
 
 ## Write the article
