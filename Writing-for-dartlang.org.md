@@ -7,7 +7,8 @@ with some special additions.
 It’s great if you can contribute using git, chromiumcodereview, and our site format,
 but we can be flexible.
 
-**Note:** We also love contributions to the API docs (api.dartlang.org),
+**Note:** We also love contributions to the API docs
+([api.dartlang.org](http://api.dartlang.org)),
 which are generated from source code and doc comments.
 For details, see
 [Guidelines for Dart Doc Comments](http://www.dartlang.org/articles/doc-comment-guidelines/)
