@@ -18,8 +18,7 @@ and, if you’re contributing to DOM-related docs such as dart:html,
 #### Contents
 * Before you write
    * Sign our CLA
-   * Decide what you’d like/need to write about
-   * Get into the spreadsheet
+   * File a bug (optional)
 * Write the article
    * Initial draft and reviews
    * Conventions
@@ -55,14 +54,17 @@ Sign Google's
 before you send us any contributions.
 (If you're a Google employee, you can skip this step.)
 
-### Decide what you’d like/need to write about
 
-### Get into the spreadsheet
+### File a bug (optional)
 
-File a bug
-(and/or talk to Kathy Walrath or to someone else in DevRel—Seth Ladd,
-Shailen Tuli, Mary Campione)
-so that you get into the Dart doc tasks spreadsheet.
+If you file a bug,
+we'll be able to plan our work better,
+and you'll be able to avoid wasting your time on duplicate work.
+Typo fixes don't require filing a bug;
+new articles do.
+Use your judgment for everything in between.
+
+Just file a bug with Docs-* type and/or Area-Site.
 
 ## Write the article
 
