@@ -2,6 +2,8 @@ Details on writing code for pages on www.dartlang.org.
 These tips do *not* apply to API docs;
 for those, see
 [Guidelines for Dart Doc Comments](http://www.dartlang.org/articles/doc-comment-guidelines/).
+For more information about contributing to www.dartlang.org, see
+[Writing for dartlang.org](/dart-lang/dartlang.org/wiki/Writing-for-dartlang.org).
 
    * Top matter
        * YAML setup code
