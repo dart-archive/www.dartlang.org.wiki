@@ -44,14 +44,12 @@ before you send us any contributions.
 
 ### File a bug (optional)
 
-If you file a bug,
+If you [file a bug](https://code.google.com/p/dart/issues/entry?template=Documentation%20issue/feedback),
 we'll be able to plan our work better,
 and you'll be able to avoid wasting your time on duplicate work.
 Typo fixes don't require filing a bug;
 new articles do.
 Use your judgment for everything in between.
-
-Just file a bug with Docs-* type and/or Area-Site.
 
 ## Write the article
 
