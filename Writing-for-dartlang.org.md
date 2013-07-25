@@ -1,12 +1,23 @@
-(This page isn't done yet, but it's probably more useful than having nothing at all.)
-
 The Dart site at www.dartlang.org (and in particular, www.dartlang.org/articles/)
 is open to contributions.
 The site uses Markdown (or HTML, if necessary)
 with some special additions.
-It’s great if you can contribute using git, chromiumcodereview, and our site format,
-but we can be flexible.
-For details on how to format your article, see
+The best way to contribute depends on the scope of your changes:
+
+* For **small fixes** like typos,
+  you can make your edits right here in github
+  by navigating to the file and clicking Edit.
+* For **larger fixes**,
+  it’s great if you can contribute using git, chromiumcodereview, and our site format,
+  but we can be flexible.
+* If you're writing a **new article**,
+  we recommend doing the initial writing and technical reviews in
+  a [Google Drive document](drive.google.com).
+  Once your article is vetted,
+  you (or we) can convert it to Markdown
+  and publish it.
+
+For details on how to format your content, see
 [Formatting Tips](/dart-lang/dartlang.org/wiki/Formatting-Tips).
 
 **Note:** We also love contributions to the API docs
@@ -15,7 +26,7 @@ which are generated from source code and doc comments.
 For details, see
 [Guidelines for Dart Doc Comments](http://www.dartlang.org/articles/doc-comment-guidelines/)
 and, if you’re contributing to DOM-related docs such as dart:html,
-[ContributingHTMLDocumentation](https://code.google.com/p/dart/wiki/ContributingHTMLDocumentation).
+[Contributing HTML Documentation](https://code.google.com/p/dart/wiki/ContributingHTMLDocumentation).
 
 #### Contents
 * Before you write
