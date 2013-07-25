@@ -26,10 +26,19 @@ For more information about contributing to www.dartlang.org, see
 
 We'll love you more if you **break lines on phrases**
 and **keep your lines short** (80 characters or less).
-These techniques make diffs shorter,
+These techniques make future diffs shorter,
 so it's easier to tell what changed and why.
-For an example, see the
-[source for the doc comment guidelines article](https://raw.github.com/dart-lang/dartlang.org/master/src/site/articles/doc-comment-guidelines/index.markdown).
+For example (from the
+[source for the doc comment guidelines article](https://raw.github.com/dart-lang/dartlang.org/master/src/site/articles/doc-comment-guidelines/index.markdown)):
+
+```
+Format your text using the markup
+specified in section 15.1.2 of the
+[Dart Language Specification](/docs/spec/).
+Although dartdoc currently recognizes some additional markdown
+(as noted below),
+it might not always.
+```
 
 ## Top matter
 
