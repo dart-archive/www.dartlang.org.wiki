@@ -5,6 +5,7 @@ for those, see
 For more information about contributing to www.dartlang.org, see
 [Writing for dartlang.org](/dart-lang/dartlang.org/wiki/Writing-for-dartlang.org).
 
+   * Line length
    * Top matter
        * YAML setup code
           * Choosing a collection
@@ -21,6 +22,14 @@ For more information about contributing to www.dartlang.org, see
    * Tips and workarounds
        * Markdown inside of HTML inside of markdown
 
+## Line length
+
+We'll love you more if you **break lines on phrases**
+and **keep your lines short** (80 characters or less).
+These techniques make diffs shorter,
+so it's easier to tell what changed and why.
+For an example, see the
+[source for the doc comment guidelines article](https://raw.github.com/dart-lang/dartlang.org/master/src/site/articles/doc-comment-guidelines/index.markdown).
 
 ## Top matter
 
