@@ -1,6 +1,8 @@
-[Create a new issue on dartbug.com with the "Documentation issue/feedback" template.](https://code.google.com/p/dart/issues/entry?template=Documentation%20issue/feedback)
+Found something wrong? missing? misleading? Let us know!
 
-Yep, that's it.
+**[Create a new issue on dartbug.com with the "Documentation issue/feedback" template](https://code.google.com/p/dart/issues/entry?template=Documentation%20issue/feedback)**
+
+Yep, it's that easy.
 
 Want to see the existing Dart bugs?
 Here are the searches we use:
