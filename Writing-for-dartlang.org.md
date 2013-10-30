@@ -24,9 +24,7 @@ For details on how to format your content, see
 ([api.dartlang.org](http://api.dartlang.org)),
 which are generated from source code and doc comments.
 For details, see
-[Guidelines for Dart Doc Comments](http://www.dartlang.org/articles/doc-comment-guidelines/)
-and, if you’re contributing to DOM-related docs such as dart:html,
-[Contributing HTML Documentation](https://code.google.com/p/dart/wiki/ContributingHTMLDocumentation).
+[Writing API Documentation](https://code.google.com/p/dart/wiki/WritingApiDocumentation).
 
 #### Contents
 * Before you write
