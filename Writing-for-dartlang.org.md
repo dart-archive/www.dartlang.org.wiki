@@ -12,7 +12,7 @@ The best way to contribute depends on the scope of your changes:
   but we can be flexible.
 * If you're writing a **new article**,
   we recommend doing the initial writing and technical reviews in
-  a [Google Drive document](drive.google.com).
+  a [Google Drive document](http://drive.google.com).
   Once your article is vetted,
   you (or we) can convert it to Markdown
   and publish it.
