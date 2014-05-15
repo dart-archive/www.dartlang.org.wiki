@@ -45,15 +45,16 @@ it might not always.
 ### YAML setup code
 
     ---
-    layout: default
-    title: "Creating Streams in Dart"
+    layout: article
+    title: "Idiomatic Dart"
     rel:
-      author: lasse-nielsen
-    description: "A Stream is a sequence of results; learn how to create your own."
+      author: bob-nystrom
+    description: 'Learn how to write code that looks and feels like Dart.'
     has-permalinks: true
     article:
-      written_on: 2013-03-12
-      collection: libraries-and-apis
+      written_on: 2011-10-01
+      updated_on: 2013-03-12
+      collection: everyday-dart
     ---
 
 The value of "collection" determines where in the
@@ -67,30 +68,20 @@ Choose one of these:
 * design-decisions
 * performance
 
-### Boilerplate for the top of the file
+### After the YAML
 
-    ---
-    layout: default
-    title: "Creating Streams in Dart"
-    rel:
-      author: lasse-nielsen
-    description: "A Stream is a sequence of results; learn how to create your own."
-    has-permalinks: true
-    article:
-      written_on: 2013-03-12
-      collection: libraries-and-apis
-    ---
-
-    # {{ page.title }}
-    {: .no_toc}
-
-    <em>Written by Bob Smith<br />
-    <time pubdate date="2012-11-21">November 2012</time>
-    </em>
-
-    A summary, no more than two paragraphs.
+After the YAML comes the TOC (usually), breadcrumbs (for tools, articles, and anything else with a real tree structure and no better way of navigating it), title, attribution, and introduction.
 
     {% include toc.html %}
+    {% include breadcrumbs.html %}
+
+    # {{ page.title }}
+
+    _Written by Bob Nystrom<br>
+    October 2011
+    (updated March 2013)_
+
+    A summary, usually one or two paragraphs.
 
     ## Your first header
 
@@ -148,7 +139,7 @@ Include a file:
 
 ### raw
 
-Used by dart-web-components to avoid problems with {{...}}.
+Used by Polymer and other web components to avoid problems with {{...}}.
 
     {% raw %}
     {% endraw %}
