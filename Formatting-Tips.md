@@ -9,7 +9,8 @@ For more information about contributing to www.dartlang.org, see
    * Top matter
        * YAML setup code
           * Choosing a collection
-       * Title, author, date
+       * After the YAML
+       * Breadcrumbs
    * Notes and warnings
    * Code (prettify)
    * Advanced {% … %}
@@ -70,10 +71,9 @@ Choose one of these:
 
 ### After the YAML
 
-After the YAML comes the TOC (usually), breadcrumbs (for tools, articles, and anything else with a real tree structure and no better way of navigating it), title, attribution, and introduction.
+After the YAML comes the TOC (usually), title, attribution, and introduction.
 
     {% include toc.html %}
-    {% include breadcrumbs.html %}
 
     # {{ page.title }}
 
@@ -84,6 +84,23 @@ After the YAML comes the TOC (usually), breadcrumbs (for tools, articles, and an
     A summary, usually one or two paragraphs.
 
     ## Your first header
+
+### Breadcrumbs
+
+To add breadcrumbs to page (for tools, articles, and anything else with a real tree structure and no better way of navigating it), include breadcrumbs.html, like this:
+
+    {% include toc.html %}
+    {% include breadcrumbs.html %}
+
+    # {{ page.title }}
+
+You can provide a shortened title (short-title in the YAML) for use in breadcrumbs. For example, src/site/tools/pub/index.markdown has way too long a name for breadcrumbs, so it defines a short-title like this:
+
+    ---
+    layout: default
+    title: "Pub Package and Asset Manager"
+    short-title: "Pub"
+    ---
 
 ## Notes and warnings
 
