@@ -94,7 +94,7 @@ To add breadcrumbs to a page (for tools, articles, and anything else with a real
 
     # {{ page.title }}
 
-You can provide a shortened title (short-title in the YAML) for use in breadcrumbs. For example, https://www.dartlang.org/tools/pub/ has way too long a name to appear in its subpages, so it defines a short-title like this:
+You can provide a shortened title (short-title in the YAML) for use in breadcrumbs. For example, https://www.dartlang.org/tools/pub/ has way too long a title to appear in its subpages, so it defines a short-title like this:
 
     ---
     layout: default
