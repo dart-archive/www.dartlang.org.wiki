@@ -87,7 +87,7 @@ After the YAML comes the TOC (usually), title, attribution, and introduction.
 
 ### Breadcrumbs
 
-To add breadcrumbs to page (for tools, articles, and anything else with a real tree structure and no better way of navigating it), include breadcrumbs.html, like this:
+To add breadcrumbs to a page (for tools, articles, and anything else with a real tree structure and no better way of navigating it), include breadcrumbs.html like this:
 
     {% include toc.html %}
     {% include breadcrumbs.html %}
