@@ -96,7 +96,7 @@ To add breadcrumbs to a page (for tools, articles, and anything else with a real
     # {{ page.title }}
 
 
-### Page titles, tab/history titles, and breadcrumbs
+### Page titles, tab and history titles, and breadcrumb strings
 
 By default, the YAML `title` is used for the page title,
 the tab/history title, and breadcrumbs, if any.
