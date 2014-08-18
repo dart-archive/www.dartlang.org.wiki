@@ -11,6 +11,7 @@ For more information about contributing to www.dartlang.org, see
           * Choosing a collection
        * After the YAML
        * Breadcrumbs
+       * Tweaking titles
    * Notes and warnings
    * Code (prettify)
    * Advanced {% … %}
