@@ -107,7 +107,7 @@ For example, pages in the Polymer.dart subsite, such as the
 [release note page](https://www.dartlang.org/polymer-dart/reference/release-notes/)
 have `subsite` set to "Polymer.dart".
 This lets the page title be short ("Release Notes")
-while giving the tab/history title some context:
+while giving the tab/history title some context;
 instead of saying "Release Notes | Dart: Structured web apps"
 the tab/history says "Release Notes | Polymer.dart | Dart: Structured web apps".
 
