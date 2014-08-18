@@ -69,6 +69,7 @@ Choose one of these:
 * design-decisions
 * performance
 
+
 ### After the YAML
 
 After the YAML comes the TOC (usually), title, attribution, and introduction.
@@ -94,13 +95,42 @@ To add breadcrumbs to a page (for tools, articles, and anything else with a real
 
     # {{ page.title }}
 
-You can provide a shortened title (short-title in the YAML) for use in breadcrumbs. For example, https://www.dartlang.org/tools/pub/ has way too long a title to appear in its subpages, so it defines a short-title like this:
+
+### Page titles, tab/history titles, and breadcrumbs
+
+By default, the YAML `title` is used for the page title,
+the tab/history title, and breadcrumbs, if any.
+You can customize this behavior using the `subsite` and `short-title` tags.
+
+The `subsite` tag adds text to the tab/history title.
+For example, pages in the Polymer.dart subsite, such as the
+[release note page](https://www.dartlang.org/polymer-dart/reference/release-notes/)
+have `subsite` set to "Polymer.dart".
+This lets the page title be short ("Release Notes")
+while giving the tab/history title some context:
+instead of saying "Release Notes | Dart: Structured web apps"
+the tab/history says "Release Notes | Polymer.dart | Dart: Structured web apps".
+
+    ---
+    layout: default
+    title: "Release Notes"
+    subsite: "Polymer.dart"
+    ...
+    ---
+
+    {% include breadcrumbs.html %}
+
+The `short-title` tag lets you shorten the page's title in the breadcrumbs.
+An example is the [Pub homepage](https://www.dartlang.org/tools/pub/):
 
     ---
     layout: default
     title: "Pub Package and Asset Manager"
     short-title: "Pub"
     ---
+    
+    {% include toc.html %}
+    {% include breadcrumbs.html %}
 
 ## Notes and warnings
 
