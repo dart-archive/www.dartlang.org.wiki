@@ -76,6 +76,15 @@ If you need to give bad examples,
 make it impossible to mistake them for good ones.
 (See the [Dart Style Guide](http://www.dartlang.org/articles/style-guide/) for a nice scheme.)
 
+Make sure that API doc links don't have the version embedded (unless you really want that).
+For example, don't link to
+[https://api.dartlang.org/1.12.2/dart-core/Object-class.html](https://api.dartlang.org/1.12.2/dart-core/Object-class.html).
+Instead, change the version string to either **stable** or **dev**:
+
+* [https://api.dartlang.org/stable/dart-core/Object-class.html](https://api.dartlang.org/stable/dart-core/Object-class.html)
+* [https://api.dartlang.org/dev/dart-core/Object-class.html](https://api.dartlang.org/dev/dart-core/Object-class.html)
+
+
 ### Choose a path
 
 Each article (or group of articles on a single subject)
